@@ -1955,6 +1955,20 @@ body.is-projector .match-feedback {
   outline: none;
 }
 
+.section-btn--home {
+  background: linear-gradient(180deg, #b7efc8, #4cbe78);
+}
+
+.section-btn--worship {
+  background: linear-gradient(180deg, #d7c6ff, #8a6adf);
+}
+
+.section-btn--worship strong,
+.section-btn--worship em,
+.section-btn--worship span {
+  color: white;
+}
+
 .section-btn--story {
   background: linear-gradient(180deg, #ffe08a, #f0b429);
 }
@@ -1975,6 +1989,15 @@ body.is-projector .match-feedback {
 
 .section-btn--game strong,
 .section-btn--game em {
+  color: white;
+}
+
+.section-btn--copy {
+  background: linear-gradient(180deg, #ffd2a8, #f08a45);
+}
+
+.section-btn--copy strong,
+.section-btn--copy em {
   color: white;
 }
 
