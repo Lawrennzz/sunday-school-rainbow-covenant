@@ -14,7 +14,7 @@ const STORY = [
       "神喜爱听祂话的人。",
     ],
     ask: "一起说：「诺亚听神的话！」",
-    words: ["诺亚"],
+    words: ["诺亚", "听话"],
     teacher:
       "创世记 6:5-8。轻轻带过「坏事」，重点放在：神看见诺亚，诺亚与神同行。不要讲可怕细节。",
   },
@@ -29,7 +29,7 @@ const STORY = [
       "他和家人一起建造大方舟。",
     ],
     ask: "做敲木头的动作：「叮叮叮！」",
-    words: ["方舟"],
+    words: ["建造", "方舟"],
     teacher:
       "创世记 6:14-22。强调：神怎么说，诺亚就怎么做。可以请孩子比划大方舟有多大。",
   },
@@ -44,7 +44,7 @@ const STORY = [
       "神亲自把方舟的门关上。",
     ],
     ask: "学一种动物叫：大象、小鸟或小羊！",
-    words: ["方舟"],
+    words: ["动物", "一对"],
     teacher:
       "创世记 7:1-16。洁净的七对、不洁净的一对，对 7–8 岁可提一句；1–6 岁说「一对一对」即可。",
   },
@@ -59,7 +59,7 @@ const STORY = [
       "神保护方舟里的人和动物。",
     ],
     ask: "双手合成小屋：「神保护我们！」",
-    words: ["方舟"],
+    words: ["大雨", "保护"],
     teacher:
       "创世记 7:17-24。不要描述人被淹没。重点：方舟里很安全，因为神看顾。雨声可用手指轻敲桌面。",
   },
@@ -74,6 +74,7 @@ const STORY = [
       "诺亚知道：地上的水退了！",
     ],
     ask: "挥挥小手，学鸽子飞一飞。",
+    words: ["鸽子", "橄榄叶"],
     teacher:
       "创世记 8:6-12。先放出乌鸦，再放出鸽子。橄榄叶代表新生命和盼望。后来人们也用它表示和平。",
   },
@@ -103,7 +104,7 @@ const STORY = [
       "神必不背弃祂的约。看见彩虹，就想起神说话算话。",
     ],
     ask: "一起说金句：「我必不背弃我的约。」",
-    words: ["诺亚", "方舟", "彩虹", "约定"],
+    words: ["金句", "记号"],
     teacher:
       "这是故事里的小结，不必另开一页。请孩子用自己的话说：听神的话、神保护、彩虹是记号、神守约定。",
   },
@@ -114,9 +115,41 @@ const WORD_DETAILS = {
     title: "诺亚",
     body: "诺亚是听神话语的人。神吩咐他建造方舟，他就照着去做。神保护他一家。",
   },
+  听话: {
+    title: "听话",
+    body: "听话就是留心听，也照着去做。诺亚听神的话，神就看顾他。",
+  },
+  建造: {
+    title: "建造",
+    body: "建造就是动手把东西做起来。神怎么说，诺亚就怎么建造方舟。",
+  },
   方舟: {
     title: "方舟",
     body: "方舟是很大的船。洪水来的时候，诺亚一家和动物都在方舟里，很平安。",
+  },
+  动物: {
+    title: "动物",
+    body: "神叫动物一对一对走进方舟。狮子、大象、小鸟都进去了。",
+  },
+  一对: {
+    title: "一对",
+    body: "一对就是两个一起。动物一对一对进方舟，神都看顾它们。",
+  },
+  大雨: {
+    title: "大雨",
+    body: "大雨下了四十昼夜。方舟在雨中平安漂着，因为神保护里面的人。",
+  },
+  保护: {
+    title: "保护",
+    body: "保护就是看顾，不让人害怕。神保护方舟里的人和动物。",
+  },
+  鸽子: {
+    title: "鸽子",
+    body: "鸽子飞出去，后来叼回一片新叶子。诺亚知道：地上的水退了。",
+  },
+  橄榄叶: {
+    title: "橄榄叶",
+    body: "橄榄叶是新长出来的叶子。它告诉我们洪水退了，新的日子来了。",
   },
   彩虹: {
     title: "彩虹",
@@ -125,6 +158,14 @@ const WORD_DETAILS = {
   约定: {
     title: "约定",
     body: "约定就是说好了、要守住的话。神的约定永不改变：祂必不背弃祂的约。",
+  },
+  金句: {
+    title: "金句",
+    body: "金句是要记住的圣经话语。今天的金句是：我必不背弃我的约。",
+  },
+  记号: {
+    title: "记号",
+    body: "记号是帮助我们记得的标记。彩虹是神约定的记号，看见它就想起神说话算话。",
   },
 };
 
@@ -789,9 +830,19 @@ const SFX_NO = "assets/audio/sfx-no.mp3";
 
 const WORD_AUDIO = {
   诺亚: "assets/audio/word-nuoya.mp3",
+  听话: "assets/audio/word-tinghua.mp3",
+  建造: "assets/audio/word-jianzao.mp3",
   方舟: "assets/audio/word-fangzhou.mp3",
+  动物: "assets/audio/word-dongwu.mp3",
+  一对: "assets/audio/word-yidui.mp3",
+  大雨: "assets/audio/word-dayu.mp3",
+  保护: "assets/audio/word-baohu.mp3",
+  鸽子: "assets/audio/word-gezi.mp3",
+  橄榄叶: "assets/audio/word-ganlanye.mp3",
   彩虹: "assets/audio/word-caihong.mp3",
   约定: "assets/audio/word-yueding.mp3",
+  金句: "assets/audio/word-jinju.mp3",
+  记号: "assets/audio/word-jihao.mp3",
 };
 
 let kidsAudioPlayer = null;
