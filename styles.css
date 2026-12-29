@@ -1935,6 +1935,7 @@ body.is-projector .match-feedback {
 .section-btn span {
   font-size: 1.8rem;
   line-height: 1;
+  color: var(--ink);
 }
 
 .section-btn strong {
@@ -1956,49 +1957,27 @@ body.is-projector .match-feedback {
 }
 
 .section-btn--home {
-  background: linear-gradient(180deg, #b7efc8, #4cbe78);
+  background: linear-gradient(180deg, #d4f6de, #8ed9a6);
 }
 
 .section-btn--worship {
-  background: linear-gradient(180deg, #d7c6ff, #8a6adf);
-}
-
-.section-btn--worship strong,
-.section-btn--worship em,
-.section-btn--worship span {
-  color: white;
+  background: linear-gradient(180deg, #efe6ff, #c9b4f5);
 }
 
 .section-btn--story {
-  background: linear-gradient(180deg, #ffe08a, #f0b429);
+  background: linear-gradient(180deg, #ffe9a8, #f6c453);
 }
 
 .section-btn--verse {
-  background: linear-gradient(180deg, #9ad7ff, #4aa3e0);
-  color: white;
-}
-
-.section-btn--verse strong,
-.section-btn--verse em {
-  color: white;
+  background: linear-gradient(180deg, #d7f1ff, #8ec8f0);
 }
 
 .section-btn--game {
-  background: linear-gradient(180deg, #ffb3c7, #ef6f8f);
-}
-
-.section-btn--game strong,
-.section-btn--game em {
-  color: white;
+  background: linear-gradient(180deg, #ffdce6, #f5a8bc);
 }
 
 .section-btn--copy {
-  background: linear-gradient(180deg, #ffd2a8, #f08a45);
-}
-
-.section-btn--copy strong,
-.section-btn--copy em {
-  color: white;
+  background: linear-gradient(180deg, #ffe6cc, #f5b57a);
 }
 
 body.is-storybook {
